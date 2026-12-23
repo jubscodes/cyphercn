@@ -1,51 +1,26 @@
-## 8bitcn/ui
+# CypherCN
 
-Accessible retro components that you can copy and paste into your apps. Free. Open Source.
+Terminal-styled components for React, built on shadcn/ui.
 
-Visit [cyphercn.com](https://cyphercn.com/)
+CypherCN is a fork of [8bitcn/ui](https://github.com/TheOrcDev/8bitcn-ui) by [OrcDev](https://github.com/TheOrcDev). The registry structure, the docs site and many of the components come from that project; this fork restyles them and adds the `cypher` set. If you want a maintained retro component library, use [8bitcn.com](https://8bitcn.com).
 
-[![Sponsor](https://img.shields.io/static/v1?label=Sponsor&message=❤&logo=GitHub&color=#fe8e86)](https://github.com/sponsors/theorcdev)
+## Status
 
-![8bitcn UI Components](./public/assets/8bitcn-readme-showcase.png)
+Work in progress. The registry is not published: [cyphercn.com](https://cyphercn.com/) does not serve it yet, so `shadcn add @cyphercn/...` will not work. To look at the components, run the site locally.
+
+## Run locally
+
+```bash
+pnpm install
+pnpm dev
+```
+
+Then open http://localhost:3000. The components are in `components/ui/cypher`.
 
 ## Contributing
 
-Please read the [contributing guide](/contributing.md).
-
-### Usage Example
-
-To add the `button` component to your project, run the following command:
-
-```bash
-pnpm dlx shadcn@latest add @cyphercn/button
-```
-
-Once installed, you can import and use the component in your files:
-
-```typescript
-import { Button } from "@/components/ui/cypher";
-
-export default function App() {
-  return <Button>Click me</Button>;
-}
-```
-
-**Note:** The import path `@/components/ui/cypher` assumes your project has a path alias configured (common in Next.js and similar frameworks). Adjust the path to match your project's structure if needed.
-
-<p align="center">
-  <img src="./public/images/readme/8bitcn-button-example.png" alt="8bitcn Button example" />
-</p>
+See the [contributing guide](/contributing.md).
 
 ## License
 
-Licensed under the [MIT license](/license.md).
-
-## Open Source Program
-
-<a href="https://vercel.com/oss">
-  <img alt="Vercel OSS Program" src="https://vercel.com/oss/program-badge.svg" />
-</a>
-
-## Star History
-
-[![Star History](https://starchart.cc/jubscodes/cyphercn-ui.svg?variant=adaptive&line=%237fce00)](https://starchart.cc/jubscodes/cyphercn-ui)
+[MIT](/license.md). Copyright (c) 2025 8bitcn, with changes by Julia Buratto.
